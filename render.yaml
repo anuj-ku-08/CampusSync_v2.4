@@ -1,5 +1,3 @@
-# In Linux / macOS / Git Bash:
-cat << 'EOF' > render.yaml
 services:
   - type: web
     name: campussync-attendance
