@@ -1,0 +1,9 @@
+{
+  "name": "CampusSync - College & Hostel Attendance",
+  "description": "Dual College & Hostel Attendance Management System with dynamic rotating anti-proxy QR codes, classroom geofencing, nightly curfew logs, and automated alerts.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

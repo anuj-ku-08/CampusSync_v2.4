@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #0b1212;
+    --bg-surface: #111b1b;
+    --bg-elevated: #152222;
+    --bg-card: #131e1e;
+    --border-subtle: #1e2e2e;
+    --border-strong: #273d3d;
+    --accent-terracotta: #df6448;
+    --accent-terracotta-hover: #cb563b;
+    --accent-sage: #48b88d;
+    --accent-amber: #d99b43;
+    --text-parchment: #f4f0ea;
+    --text-muted: #9caaa5;
+    --text-subtle: #687873;
+  }
+
+  body {
+    background-color: #0b1212;
+    color: #f4f0ea;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Newsreader', Georgia, Cambria, 'Times New Roman', serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom scrollbars with Ashworth & Vane dark pine-slate tone */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1212;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e2e2e;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a3e3e;
+}
+
+/* Print Styles for Formal Administrative Attendance Reports */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0b1212 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-container {
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: #ffffff !important;
+    color: #0b1212 !important;
+  }
+}
