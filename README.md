@@ -19,7 +19,7 @@
 
 <br/>
 
-**[Live Demo]((https://campussync-attendance.onrender.com/))** · **[Features](#key-features)** · **[Architecture](#system-architecture)** · **[Security](#anti-proxy-security-pipeline)** · **[API Reference](#rest-api-reference)** · **[Local Setup](#getting-started-local-development)** · **[Deploy on Render](#deploying-to-render)**
+**[Live Demo](#https://campussync-attendance.onrender.com/)** · **[Features](#key-features)** · **[Architecture](#system-architecture)** · **[Security](#anti-proxy-security-pipeline)** · **[API Reference](#rest-api-reference)** · **[Local Setup](#getting-started-local-development)** · **[Deploy on Render](#deploying-to-render)**
 
 </div>
 
