@@ -327,10 +327,9 @@ Contributions, bug reports, and feature suggestions are welcome!
 
 ## Author
 
-- **Name:** `[Your Full Name]`
-- **GitHub:** [@your-github-username](https://github.com/your-github-username)
-- **Email:** `[your-email@example.com]`
-- **Live Demo:** `[https://your-live-app-url.onrender.com]`
+- **Name:** `Anuj Kumar`
+- **GitHub:** (https://github.com/anuj-ku-08)
+- **Email:** `anuj.kumar.241118@gmail.com`
 
 ---
 
